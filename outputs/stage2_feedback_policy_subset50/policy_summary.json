@@ -1,0 +1,50 @@
+{
+  "num_prompts": 202,
+  "action_counts": {
+    "accept_stage2": 105,
+    "no_stage2": 29,
+    "possible_overseg_review": 52,
+    "needs_expand_rerun": 16
+  },
+  "reason_counts": {
+    "stage2_verifier_ok": 105,
+    "no_stage2_result": 29,
+    "stage2_small_target_overseg": 52,
+    "stage2_touches_roi_border": 16
+  },
+  "lesion_action_counts": {
+    "single_nodule::accept_stage2": 49,
+    "multi_nodule_or_multi_lesion::accept_stage2": 38,
+    "multi_nodule_or_multi_lesion::no_stage2": 7,
+    "multi_nodule_or_multi_lesion::possible_overseg_review": 22,
+    "single_nodule::possible_overseg_review": 27,
+    "single_nodule::no_stage2": 17,
+    "cavitary_cyst::no_stage2": 1,
+    "cavitary_cyst::accept_stage2": 2,
+    "cavitary_cyst::needs_expand_rerun": 1,
+    "other::accept_stage2": 4,
+    "mass::needs_expand_rerun": 13,
+    "cavitary_cyst::possible_overseg_review": 1,
+    "mass::accept_stage2": 2,
+    "mass::no_stage2": 3,
+    "patchy_consolidation::accept_stage2": 10,
+    "patchy_consolidation::no_stage2": 1,
+    "patchy_consolidation::needs_expand_rerun": 2,
+    "patchy_consolidation::possible_overseg_review": 1,
+    "mass::possible_overseg_review": 1
+  },
+  "avg_stage1_dice": 0.2507424716995486,
+  "avg_stage2_baseline_dice": 0.27309238102022315,
+  "avg_policy_replay_dice_without_actual_rerun": 0.27309238102022315,
+  "total_degradation_threshold": -0.05,
+  "total_meaningful_stage2_degradations": 44,
+  "flagged_meaningful_degradations": 27,
+  "missed_meaningful_degradations": 17,
+  "avoided_degradations_by_fallback_stage1": 0,
+  "false_fallback_or_rerun_flags": 41,
+  "notes": [
+    "needs_expand_rerun is only a flag in this replay; no new Stage 2 mask is generated here.",
+    "possible_overseg_review is a risk flag by default, not an automatic fallback.",
+    "policy_replay_dice uses Stage 1 only for fallback_stage1/no_stage2; expand-rerun and review cases keep current Stage 2 Dice until rerun or a safer fallback rule is implemented."
+  ]
+}

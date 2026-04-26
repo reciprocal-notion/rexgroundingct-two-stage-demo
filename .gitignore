@@ -1,0 +1,55 @@
+# Local secrets
+.modelscope_upload.env
+.env
+*.env
+AGENT.md
+
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+*.iml
+
+# Temporary and upload artifacts
+tmp/
+upload/
+*.zip
+*.log
+*.err
+*.err.log
+
+# Large local data, model caches, and vendored packages
+data/
+datasets/
+models/
+third_party/
+
+# Heavy outputs are ignored by default. Selected lightweight metrics are
+# explicitly unignored below for the public GitHub repository.
+outputs/**
+!outputs/
+!outputs/two_stage_subset50_fixed_summary.json
+!outputs/eval_two_stage_pipeline_subset50_fixed_full.json
+!outputs/eval_stage2_feedback_expand_rerun_subset50.csv
+!outputs/stage2_feedback_selected_subset50_eval.json
+!outputs/stage2_feedback_selected_subset50_decisions.csv
+!outputs/stage2_feedback_policy_subset50/
+!outputs/stage2_feedback_policy_subset50/policy_summary.json
+!outputs/stage2_feedback_policy_subset50/policy_decisions.csv
+!outputs/visualizations/
+!outputs/visualizations/visualization_index.csv
+!outputs/visualizations/visualization_index.json
+
+# Model/checkpoint weights should stay on ModelScope, not GitHub.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.model
+*.nii
+*.nii.gz
+*.npy
+*.npz

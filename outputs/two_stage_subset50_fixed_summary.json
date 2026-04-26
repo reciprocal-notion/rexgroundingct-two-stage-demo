@@ -1,0 +1,80 @@
+{
+  "dataset_scope": {
+    "ct_count": 50,
+    "prompt_count": 202,
+    "avg_prompts_per_ct": 4.04
+  },
+  "stage1": {
+    "cases_ran": 50,
+    "prompts_ran": 202,
+    "nonempty_stage1_masks": 174,
+    "stage1_nonempty_rate": 0.861386
+  },
+  "proposals": {
+    "proposal_count_before_dedup": 721,
+    "proposal_count_after_clustering": 578,
+    "avg_proposals_per_prompt": 4.1676,
+    "avg_proposals_per_ct": 14.42,
+    "avg_clusters_per_ct": 11.56,
+    "prompts_per_ct_distribution": {
+      "min": 2,
+      "p25": 3.0,
+      "p50": 4.0,
+      "p75": 5.0,
+      "max": 7,
+      "mean": 4.04
+    },
+    "proposals_per_prompt_distribution": {
+      "min": 1,
+      "p25": 2.0,
+      "p50": 2.0,
+      "p75": 5.0,
+      "max": 48,
+      "mean": 4.167630057803469
+    },
+    "cluster_size_distribution": {
+      "min": 1,
+      "p25": 1.0,
+      "p50": 1.0,
+      "p75": 1.0,
+      "max": 6,
+      "mean": 1.2474048442906573
+    }
+  },
+  "stage2_verifier": {
+    "foreground_voxels_distribution": {
+      "min": 126,
+      "p25": 401.0,
+      "p50": 834.0,
+      "p75": 2391.0,
+      "max": 320345,
+      "mean": 6400.24133148405
+    },
+    "foreground_ratio_distribution": {
+      "min": 0.0002848307291666667,
+      "p25": 0.0009064850983796296,
+      "p50": 0.0018853081597222222,
+      "p75": 0.005405002170138889,
+      "max": 0.7241595232928241,
+      "mean": 0.014468138137216187
+    },
+    "touches_border_count": 26,
+    "touches_border_rate": 0.036061,
+    "num_components_distribution": {
+      "min": 1,
+      "p25": 1.0,
+      "p50": 1.0,
+      "p75": 1.0,
+      "max": 27,
+      "mean": 1.2371705963938973
+    },
+    "largest_component_ratio_distribution": {
+      "min": 0.7703193321849742,
+      "p25": 1.0,
+      "p50": 1.0,
+      "p75": 1.0,
+      "max": 1.0,
+      "mean": 0.9995707077686706
+    }
+  }
+}
