@@ -12,6 +12,7 @@ __pycache__/
 .ruff_cache/
 .idea/
 *.iml
+.vscode
 
 # Temporary and upload artifacts
 tmp/
